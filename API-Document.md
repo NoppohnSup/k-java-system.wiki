@@ -122,10 +122,7 @@
 ### example response
 ```json
 {
-    "data": {
-        "branchId": 1,
-        "totalMoney": 1000000.0
-    },
+    "data": "",
     "message": "Success"
 }
 ```
