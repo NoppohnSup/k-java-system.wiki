@@ -68,3 +68,90 @@
 }
 ```
 ---
+### API : [POST] update location from money truck
+|    Method     |      Url      |    Description     | 
+| ------------- | ------------- | -------------      |
+| POST  | /location | update location of money truck  | 
+
+### example request
+```json
+{
+    "truckId": 1,
+    "lat": 100.000,
+    "long": 100.000
+}
+```
+
+### example response
+```json
+{
+    "data": "",
+    "message": "Success"
+}
+```
+---
+### API : [GET] total money from branch
+|    Method     |      Url      |    Description     | 
+| ------------- | ------------- | -------------      |
+| GET  | /bank_money/:branch_id?employeeId=1  | get total money in branch  | 
+
+### example response
+```json
+{
+    "data": {
+        "branch_id": 1,
+        "totalMoney": 0.0
+    },
+    "message": "Success"
+}
+```
+---
+### API : [POST] update bank_money
+|    Method     |      Url      |    Description     | 
+| ------------- | ------------- | -------------      |
+| POST  | /bank_money/update | update bank_money by branch | 
+
+### example request
+```json
+{
+    "employee_id": 1,
+    "money": 100.00
+}
+```
+
+### example response
+```json
+{
+    "data": {
+        "branch_id": 1,
+        "totalMoney": 1000000.0
+    },
+    "message": "Success"
+}
+```
+---
+### API : [POST] webhook update currency
+|    Method     |      Url      |    Description     | 
+| ------------- | ------------- | -------------      |
+| POST  | /currency/update | webhook update currency from F | 
+
+### example request
+```json
+{
+    "data": [
+       {
+         "currency": "USD",
+         "value": "34" 
+       }
+    ]
+}
+```
+
+### example response
+```json
+{
+    "data": "",
+    "message": "Success"
+}
+```
+---
