@@ -99,7 +99,7 @@
 ```json
 {
     "data": {
-        "branch_id": 1,
+        "branchId": 1,
         "totalMoney": 0.0
     },
     "message": "Success"
