@@ -115,6 +115,7 @@
 ```json
 {
     "employeeId": 1,
+    "branchId": 1,
     "money": 100.00
 }
 ```
