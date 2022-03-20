@@ -114,7 +114,7 @@
 ### example request
 ```json
 {
-    "employee_id": 1,
+    "employeeId": 1,
     "money": 100.00
 }
 ```
@@ -123,7 +123,7 @@
 ```json
 {
     "data": {
-        "branch_id": 1,
+        "branchId": 1,
         "totalMoney": 1000000.0
     },
     "message": "Success"
